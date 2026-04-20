@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1></h1>
+    <script>
+      //challenge 11
+      function hello(name) {
+        console.log("Hello " + name + ", and welcome!");
+      }
+      hello("John");
+
+      //challenge 12
+      function hello(name) {
+        console.log("Hello " + name + ", and welcome!");
+      }
+      var userName = prompt("provide your name");
+      hello(userName);
+
+      //challenge 13
+    function hello(name) {
+      if (!name) {
+     console.log("You didn't give me your name");
+    } else {
+     console.log("Hello " + name + ", and welcome!");
+    }
+    }
+     var userName = prompt("provide your name");
+     hello(userName);
+
+     //challenge 14
+     function hello(name) {
+     var greeting = "Hello " + name + ", and welcome!";
+      return greeting;
+    }
+      var userName = prompt("provide your name");
+      console.log(hello(userName));
+
+    //challenge 15
+    function hello(name) {
+      var greeting = "Hello " + name + ", and welcome!";
+      return greeting;
+      }
+
+    function hospitality(name, gifts) {
+      console.log(hello(name));
+    for (var i = 0; i < gifts.length; i++) {
+      console.log(name + ", would you like some " + gifts[i] + "?");
+     }
+    }
+
+    var foods = ["cheese", "fruit", "chicken", "dessert", "candy"];
+    var userName = prompt("provide your name");
+    hospitality(userName, foods);
+
+    //challenge 16
+  function getRandomInt(max) {
+    return Math.floor(Math.random() * max);
+  }
+
+  function hello(name) {
+    var greeting = "Hello " + name + ", and welcome!";
+    return greeting;
+  }
+
+  function hospitality(name, gifts) {
+   console.log(hello(name));
+   var randomGift = gifts[getRandomInt(gifts.length)];
+   console.log(name + ", would you like some " + randomGift + "?");
+ }
+
+  var foods = ["cheese", "fruit", "chicken", "dessert", "candy"];
+  var userName = prompt("provide your name");
+  hospitality(userName, foods);
+  
+       //var userNum = prompt("enter your number");
+      //if (userNum > 10) {
+        //console.log("your number is large");
+      //} else {
+        //console.log("your number is small");
+      //}
+      //if (userNum !== Number) {
+        //console.log("error");
+      //}
+    </script>
+</body>
+</html>
